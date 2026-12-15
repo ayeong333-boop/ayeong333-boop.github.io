@@ -630,7 +630,7 @@ function renderCase(){
     </tbody></table>
     <p class="cap">강조한 행이 제 담당입니다. 위험 구간 색칠, 안전시설 칩·업종 검색, 주변 100m 안전 정보도 맡았습니다.</p>`)}
 
-  ${sec('03','Architecture',`<figure class="fig"><img src="assets/architecture.jpg" alt="React 앱이 Vite 프록시를 거쳐 Spring Boot REST·WebSocket 서버와 통신하고 MySQL에 저장하는 시스템 구성" loading="lazy"><figcaption>시스템 아키텍처 · 경로 계산과 실시간 알림을 하나의 Spring Boot 서버에서 처리</figcaption></figure>`)}
+  ${sec('03','Architecture',`<figure class="fig"><img src="architecture.jpg" alt="React 앱이 Vite 프록시를 거쳐 Spring Boot REST·WebSocket 서버와 통신하고 MySQL에 저장하는 시스템 구성" loading="lazy"><figcaption>시스템 아키텍처 · 경로 계산과 실시간 알림을 하나의 Spring Boot 서버에서 처리</figcaption></figure>`)}
 
   ${sec('04','귀가 모드 (FR-07)',`<p class="lead">혼자 걷는 귀갓길에서 경로 이탈이나 멈춤을 알아챌 사람이 없다는 문제에서 출발했습니다. 사용자에게 <b>먼저 묻고</b>, 응답이 없을 때만 주변에 알립니다.</p>
     <div class="phones">${phone('check')}${phone('toast')}</div>
@@ -677,7 +677,7 @@ function renderCase(){
   ${sec('08','Troubleshooting',`<div class="issues" style="grid-template-columns:repeat(2,minmax(0,1fr))">${ISSUES.map(issueHtml).join('')}</div>
     <div style="margin-top:18px">${pre(CODE_ABORT)}</div>`)}
 
-  ${sec('09','ERD',`<figure class="fig"><img src="assets/erd.png" alt="ERD: member를 중심으로 favorite, route_favorite, report, report_vote, sos_alert, 공공데이터 street_light, cctv, 도로 그래프 node, edge"><figcaption>제 담당 테이블: favorite, route_favorite</figcaption></figure>`)}
+  ${sec('09','ERD',`<figure class="fig"><img src="erd.png" alt="ERD: member를 중심으로 favorite, route_favorite, report, report_vote, sos_alert, 공공데이터 street_light, cctv, 도로 그래프 node, edge"><figcaption>제 담당 테이블: favorite, route_favorite</figcaption></figure>`)}
 
   ${sec('10','Team KPT',`<div class="kpt">
       <div><b>Keep</b><ul><li>화면부터 저장까지 기능 단위로 분담</li><li>브랜치와 PR로 변경 내용 공유</li><li>티맵 경로와 150쌍 비교해 품질을 수치로 확인 (10% 넘게 긴 경로 0건)</li><li>직접 조사한 횡단보도 193곳 활용</li></ul></div>
